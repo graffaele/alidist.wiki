@@ -1,0 +1,3 @@
+Welcome to the alidist wiki!
+
+Some recipes are changed in order to let xalienfs, XRootD and ROOT point to custom github repositories and branches. The final aim is to use modified versions of these software, accomodated to test the build with new versions and in particular XRootD plugins.
